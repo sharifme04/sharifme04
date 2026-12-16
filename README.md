@@ -27,7 +27,7 @@
 
 ## 🚀 About Me
 
-**8+ years** Senior Software Engineer building production systems across frontend, mobile, backend, and realtime communication — and an **M.Sc. in Computational Materials Science** with hands-on FEM simulation research. I work across the full stack, apply **AI-native development** workflows daily (Claude, GPT, Gemini), and build scientific computing projects in Rust from first principles. Recently I have been independently shipping complete products on a Rust backend — see **Live Products** below: [AishoHopathi](https://aishohopathi.com/) (RAG education platform for Grades 6–10), [PayraChat](https://payrachat.payralab.com/) (real-time, offline-first messaging), [BIE](https://bie.payralab.com/) (matrimony app on the App Store & Google Play), [Live Pulse](https://livepulse.payralab.com/) (nearby marketplace) and [Doctor App](https://doctorapp.payralab.com/) (prescriptions & patient records).
+**8+ years** Senior Software Engineer building production systems across frontend, mobile, backend, and realtime communication — and an **M.Sc. in Computational Materials Science** with hands-on FEM simulation research. I work across the full stack, apply **AI-native development** workflows daily (Claude, GPT, Gemini), and build scientific computing projects in Rust from first principles. Recently I have been independently shipping complete products on a Rust backend — see **Live Products** below: [AishoHopathi](https://aishohopathi.com/) (RAG education platform for Grades 6–10), [PayraChat](https://payrachat.payralab.com/) (real-time, offline-first messaging), [BIE](https://bie.payralab.com/) (matrimony app on the App Store & Google Play), [Live Pulse](https://livepulse.payralab.com/) (nearby marketplace), [Doctor App](https://doctorapp.payralab.com/) (prescriptions & patient records) and [CE Agent](https://ce.payralab.com/) (change impact and CE documentation for machine builders).
 
 I have a strong mathematical foundation in numerical methods. Since vector search and AI-related work are also numerical, my learning curve is very fast.
 
@@ -96,6 +96,11 @@ I am **not limited to one domain** — I can deliver across:
 <td><b><a href="https://doctorapp.payralab.com/">🩺 Doctor App — Prescriptions &amp; Patient Records</a></b></td>
 <td>Rust · PostgreSQL · Flutter · React web app · management console</td>
 <td>Bangla + English for doctors in Bangladesh · searchable medicine list · downloadable PDF prescriptions · pilot, store release upcoming · <a href="https://doctor-web-bpw.pages.dev">web app</a></td>
+</tr>
+<tr>
+<td><b><a href="https://ce.payralab.com/">⚙️ CE Agent — Change Impact &amp; CE Documentation for Machine Builders</a></b></td>
+<td>Rust · Axum · SQLx · PostgreSQL (row-level security) · React · TypeScript · Contabo · Cloudflare</td>
+<td>Shows which hazards, safety measures and CE documents must be checked again when a machine part changes · risk assessment, technical file with Word export, retrofit check, safety software register · German + English · the expert decides · trial by invitation</td>
 </tr>
 </table>
 
